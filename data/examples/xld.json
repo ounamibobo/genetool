@@ -1,0 +1,16 @@
+{
+  "name": "X 连锁显性（XLD）示例：类抗维生素D佝偻病家系",
+  "description": "男患者 I-1 女儿全患病、儿子全正常；女性患者多于男性；无父传子",
+  "diseases": ["类抗维生素D佝偻病"],
+  "members": [
+    {"id": "I-1", "sex": "male", "affected": {"类抗维生素D佝偻病": "affected"}},
+    {"id": "I-2", "sex": "female", "affected": {"类抗维生素D佝偻病": "unaffected"}},
+    {"id": "II-1", "sex": "female", "affected": {"类抗维生素D佝偻病": "affected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-2", "sex": "female", "affected": {"类抗维生素D佝偻病": "affected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-3", "sex": "male", "affected": {"类抗维生素D佝偻病": "unaffected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-4", "sex": "male", "affected": {"类抗维生素D佝偻病": "unaffected"}},
+    {"id": "III-1", "sex": "male", "affected": {"类抗维生素D佝偻病": "affected"}, "father_id": "II-4", "mother_id": "II-1"},
+    {"id": "III-2", "sex": "female", "affected": {"类抗维生素D佝偻病": "affected"}, "is_proband": true, "father_id": "II-4", "mother_id": "II-1"},
+    {"id": "III-3", "sex": "female", "affected": {"类抗维生素D佝偻病": "unaffected"}, "father_id": "II-4", "mother_id": "II-1"}
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "name": "合成演示家系 mitochondrial-04",
+  "description": "正向模拟生成：模式=mitochondrial，q=0.01，外显率=1.0，缺失率=0.0",
+  "members": [
+    {
+      "id": "I-1",
+      "sex": "male",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": null,
+      "mother_id": null
+    },
+    {
+      "id": "I-2",
+      "sex": "female",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": null,
+      "mother_id": null
+    },
+    {
+      "id": "II-1",
+      "sex": "male",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": "I-1",
+      "mother_id": "I-2"
+    },
+    {
+      "id": "II-2",
+      "sex": "female",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": "I-1",
+      "mother_id": "I-2"
+    },
+    {
+      "id": "II-3",
+      "sex": "male",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": "I-1",
+      "mother_id": "I-2"
+    },
+    {
+      "id": "II-4",
+      "sex": "male",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": null,
+      "mother_id": null
+    },
+    {
+      "id": "II-5",
+      "sex": "female",
+      "affected": "affected",
+      "is_proband": false,
+      "father_id": null,
+      "mother_id": null
+    },
+    {
+      "id": "III-1",
+      "sex": "male",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": "II-4",
+      "mother_id": "II-2"
+    },
+    {
+      "id": "III-2",
+      "sex": "female",
+      "affected": "affected",
+      "is_proband": false,
+      "father_id": "II-3",
+      "mother_id": "II-5"
+    },
+    {
+      "id": "III-3",
+      "sex": "male",
+      "affected": "affected",
+      "is_proband": false,
+      "father_id": "II-3",
+      "mother_id": "II-5"
+    },
+    {
+      "id": "III-4",
+      "sex": "male",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": null,
+      "mother_id": null
+    },
+    {
+      "id": "III-5",
+      "sex": "female",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": null,
+      "mother_id": null
+    },
+    {
+      "id": "IV-1",
+      "sex": "female",
+      "affected": "affected",
+      "is_proband": true,
+      "father_id": "III-4",
+      "mother_id": "III-2"
+    },
+    {
+      "id": "IV-2",
+      "sex": "female",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": "III-1",
+      "mother_id": "III-5"
+    }
+  ]
+}

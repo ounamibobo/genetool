@@ -1,0 +1,6 @@
+pydantic>=2
+matplotlib>=3.8
+streamlit>=1.30
+pytest>=8
+pandas>=2
+scikit-learn>=1.4

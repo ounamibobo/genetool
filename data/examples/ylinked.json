@@ -1,0 +1,16 @@
+{
+  "name": "伴 Y 遗传示例：外耳道多毛症样家系",
+  "description": "仅男性受累，患病父亲的儿子全部患病（父传子）",
+  "diseases": ["类外耳道多毛症"],
+  "members": [
+    {"id": "I-1", "sex": "male", "affected": {"类外耳道多毛症": "affected"}},
+    {"id": "I-2", "sex": "female", "affected": {"类外耳道多毛症": "unaffected"}},
+    {"id": "II-1", "sex": "male", "affected": {"类外耳道多毛症": "affected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-2", "sex": "male", "affected": {"类外耳道多毛症": "affected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-3", "sex": "female", "affected": {"类外耳道多毛症": "unaffected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-4", "sex": "female", "affected": {"类外耳道多毛症": "unaffected"}},
+    {"id": "III-1", "sex": "male", "affected": {"类外耳道多毛症": "affected"}, "is_proband": true, "father_id": "II-1", "mother_id": "II-4"},
+    {"id": "III-2", "sex": "male", "affected": {"类外耳道多毛症": "affected"}, "father_id": "II-1", "mother_id": "II-4"},
+    {"id": "III-3", "sex": "female", "affected": {"类外耳道多毛症": "unaffected"}, "father_id": "II-1", "mother_id": "II-4"}
+  ]
+}

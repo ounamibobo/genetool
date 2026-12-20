@@ -1,0 +1,15 @@
+{
+  "name": "X 连锁隐性（XLR）示例：类血友病家系",
+  "description": "患者全为男性、无父传子、经携带者母亲（II-1，其父 I-1 患病）传递",
+  "diseases": ["类血友病"],
+  "members": [
+    {"id": "I-1", "sex": "male", "affected": {"类血友病": "affected"}},
+    {"id": "I-2", "sex": "female", "affected": {"类血友病": "unaffected"}},
+    {"id": "II-1", "sex": "female", "affected": {"类血友病": "unaffected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-2", "sex": "male", "affected": {"类血友病": "unaffected"}},
+    {"id": "III-1", "sex": "male", "affected": {"类血友病": "affected"}, "is_proband": true, "father_id": "II-2", "mother_id": "II-1"},
+    {"id": "III-2", "sex": "male", "affected": {"类血友病": "affected"}, "father_id": "II-2", "mother_id": "II-1"},
+    {"id": "III-3", "sex": "male", "affected": {"类血友病": "unaffected"}, "father_id": "II-2", "mother_id": "II-1"},
+    {"id": "III-4", "sex": "female", "affected": {"类血友病": "unaffected"}, "father_id": "II-2", "mother_id": "II-1"}
+  ]
+}

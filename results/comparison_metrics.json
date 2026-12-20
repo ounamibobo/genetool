@@ -1,0 +1,211 @@
+{
+  "dataset": {
+    "patterns": [
+      "AD",
+      "AR",
+      "XLD",
+      "XLR",
+      "Y-linked",
+      "mitochondrial"
+    ],
+    "n_per_pattern": 200,
+    "total": 1200,
+    "gen_seed": 42,
+    "gen_kwargs": {
+      "allele_freq": 0.01,
+      "penetrance": 1.0,
+      "missing_rate": 0.0
+    }
+  },
+  "split": {
+    "test_ratio": 0.2,
+    "train": 960,
+    "test": 240,
+    "split_seed": 43,
+    "rf_seed": 44
+  },
+  "engines": {
+    "rule_likelihood_fusion": {
+      "engine": "rule_likelihood_fusion",
+      "n_samples": 240,
+      "top1_accuracy": 0.5541666666666667,
+      "top2_accuracy": 0.825,
+      "macro_f1": 0.534891955731536,
+      "per_class": {
+        "AD": {
+          "precision": 0.4473684210526316,
+          "recall": 0.425,
+          "support": 40.0
+        },
+        "AR": {
+          "precision": 1.0,
+          "recall": 0.15,
+          "support": 40.0
+        },
+        "XLD": {
+          "precision": 0.46808510638297873,
+          "recall": 0.55,
+          "support": 40.0
+        },
+        "XLR": {
+          "precision": 0.4069767441860465,
+          "recall": 0.875,
+          "support": 40.0
+        },
+        "Y-linked": {
+          "precision": 0.9210526315789473,
+          "recall": 0.875,
+          "support": 40.0
+        },
+        "mitochondrial": {
+          "precision": 0.72,
+          "recall": 0.45,
+          "support": 40.0
+        }
+      },
+      "confusion_matrix": {
+        "AD": {
+          "XLR": 6,
+          "XLD": 14,
+          "AD": 17,
+          "mitochondrial": 3
+        },
+        "AR": {
+          "XLD": 11,
+          "AR": 6,
+          "XLR": 17,
+          "AD": 5,
+          "Y-linked": 1
+        },
+        "XLD": {
+          "AD": 12,
+          "XLD": 22,
+          "mitochondrial": 3,
+          "XLR": 3
+        },
+        "XLR": {
+          "AD": 3,
+          "XLR": 35,
+          "Y-linked": 1,
+          "mitochondrial": 1
+        },
+        "Y-linked": {
+          "Y-linked": 35,
+          "XLR": 5
+        },
+        "mitochondrial": {
+          "XLR": 20,
+          "mitochondrial": 18,
+          "Y-linked": 1,
+          "AD": 1
+        }
+      },
+      "elapsed_sec": 13.39,
+      "errors": 0
+    },
+    "random_forest": {
+      "engine": "random_forest",
+      "n_samples": 240,
+      "top1_accuracy": 0.5083333333333333,
+      "top2_accuracy": 0.775,
+      "macro_f1": 0.5083189237093485,
+      "per_class": {
+        "AD": {
+          "precision": 0.4642857142857143,
+          "recall": 0.325,
+          "support": 40.0
+        },
+        "AR": {
+          "precision": 0.46153846153846156,
+          "recall": 0.45,
+          "support": 40.0
+        },
+        "XLD": {
+          "precision": 0.5263157894736842,
+          "recall": 0.5,
+          "support": 40.0
+        },
+        "XLR": {
+          "precision": 0.3953488372093023,
+          "recall": 0.425,
+          "support": 40.0
+        },
+        "Y-linked": {
+          "precision": 0.8378378378378378,
+          "recall": 0.775,
+          "support": 40.0
+        },
+        "mitochondrial": {
+          "precision": 0.41818181818181815,
+          "recall": 0.575,
+          "support": 40.0
+        }
+      },
+      "confusion_matrix": {
+        "AD": {
+          "mitochondrial": 7,
+          "AR": 8,
+          "AD": 13,
+          "XLD": 10,
+          "Y-linked": 2
+        },
+        "AR": {
+          "AR": 18,
+          "XLR": 12,
+          "Y-linked": 2,
+          "AD": 2,
+          "mitochondrial": 4,
+          "XLD": 2
+        },
+        "XLD": {
+          "XLD": 20,
+          "AD": 9,
+          "AR": 4,
+          "mitochondrial": 7
+        },
+        "XLR": {
+          "AD": 3,
+          "mitochondrial": 9,
+          "XLD": 2,
+          "XLR": 17,
+          "AR": 8,
+          "Y-linked": 1
+        },
+        "Y-linked": {
+          "Y-linked": 31,
+          "mitochondrial": 5,
+          "XLR": 4
+        },
+        "mitochondrial": {
+          "XLR": 10,
+          "XLD": 4,
+          "mitochondrial": 23,
+          "Y-linked": 1,
+          "AD": 1,
+          "AR": 1
+        }
+      },
+      "elapsed_sec": 0.77,
+      "feature_importances": {
+        "affected_ratio": 0.12447063788462377,
+        "n_members": 0.10505106303221728,
+        "has_unaffected_couple_affected_child": 0.10460028685156736,
+        "male_affected_ratio": 0.09721936803454091,
+        "only_male_affected_with_father_to_son": 0.086532818925074,
+        "all_affected_male": 0.06620738302871854,
+        "affected_gen_span": 0.06478870723283751,
+        "n_father_to_son": 0.0625454363134274,
+        "n_affected": 0.04951444118806247,
+        "affected_father_no_affected_child": 0.04406410606448558,
+        "affected_mother_all_children_affected": 0.04242619061777551,
+        "affected_generations_ratio": 0.041782300553742525,
+        "n_father_to_daughter": 0.03334835677938008,
+        "n_generations": 0.02688861317006143,
+        "n_mother_to_son": 0.025283877564298732,
+        "n_mother_to_daughter": 0.02527641275918696,
+        "n_unknown_affected": 0.0
+      }
+    }
+  },
+  "total_elapsed_sec": 17.38
+}

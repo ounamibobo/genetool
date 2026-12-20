@@ -1,0 +1,18 @@
+{
+  "name": "线粒体/母系遗传示例：类 Leber 视神经病变家系",
+  "description": "患病母亲 I-2/II-2 传给全部子女；患病父亲 II-1 不传递",
+  "diseases": ["类Leber视神经病变"],
+  "members": [
+    {"id": "I-1", "sex": "male", "affected": {"类Leber视神经病变": "unaffected"}},
+    {"id": "I-2", "sex": "female", "affected": {"类Leber视神经病变": "affected"}},
+    {"id": "II-1", "sex": "male", "affected": {"类Leber视神经病变": "affected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-2", "sex": "female", "affected": {"类Leber视神经病变": "affected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-3", "sex": "male", "affected": {"类Leber视神经病变": "affected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-4", "sex": "male", "affected": {"类Leber视神经病变": "unaffected"}},
+    {"id": "II-5", "sex": "female", "affected": {"类Leber视神经病变": "unaffected"}},
+    {"id": "III-1", "sex": "male", "affected": {"类Leber视神经病变": "affected"}, "father_id": "II-4", "mother_id": "II-2"},
+    {"id": "III-2", "sex": "female", "affected": {"类Leber视神经病变": "affected"}, "is_proband": true, "father_id": "II-4", "mother_id": "II-2"},
+    {"id": "III-3", "sex": "male", "affected": {"类Leber视神经病变": "unaffected"}, "father_id": "II-1", "mother_id": "II-5"},
+    {"id": "III-4", "sex": "female", "affected": {"类Leber视神经病变": "unaffected"}, "father_id": "II-1", "mother_id": "II-5"}
+  ]
+}

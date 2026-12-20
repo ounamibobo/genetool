@@ -1,0 +1,54 @@
+{
+  "name": "合成演示家系 AR-20",
+  "description": "正向模拟生成：模式=AR，q=0.01，外显率=1.0，缺失率=0.0",
+  "members": [
+    {
+      "id": "I-1",
+      "sex": "male",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": null,
+      "mother_id": null
+    },
+    {
+      "id": "I-2",
+      "sex": "female",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": null,
+      "mother_id": null
+    },
+    {
+      "id": "II-1",
+      "sex": "male",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": "I-1",
+      "mother_id": "I-2"
+    },
+    {
+      "id": "II-2",
+      "sex": "female",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": "I-1",
+      "mother_id": "I-2"
+    },
+    {
+      "id": "II-3",
+      "sex": "male",
+      "affected": "affected",
+      "is_proband": true,
+      "father_id": null,
+      "mother_id": null
+    },
+    {
+      "id": "III-1",
+      "sex": "female",
+      "affected": "unaffected",
+      "is_proband": false,
+      "father_id": "II-3",
+      "mother_id": "II-2"
+    }
+  ]
+}

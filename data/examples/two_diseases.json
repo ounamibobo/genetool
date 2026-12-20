@@ -1,0 +1,17 @@
+{
+  "name": "多疾病示例：甲病（AD，类亨廷顿病）+ 乙病（AR，类白化病）",
+  "description": "同一家系携带两种独立遗传的单基因病：甲病沿 I-1 -> II-1 -> III-1/III-2 显性传递（含父传子、男女均有患者）；乙病为双亲正常（II-2 x II-3）生出患儿 III-3 的隐性散发。先证者为 III-3。",
+  "diseases": ["甲病（类亨廷顿病）", "乙病（类白化病）"],
+  "members": [
+    {"id": "I-1", "sex": "male", "affected": {"甲病（类亨廷顿病）": "affected", "乙病（类白化病）": "unaffected"}},
+    {"id": "I-2", "sex": "female", "affected": {"甲病（类亨廷顿病）": "unaffected", "乙病（类白化病）": "unaffected"}},
+    {"id": "II-1", "sex": "male", "affected": {"甲病（类亨廷顿病）": "affected", "乙病（类白化病）": "unaffected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-2", "sex": "female", "affected": {"甲病（类亨廷顿病）": "unaffected", "乙病（类白化病）": "unaffected"}, "father_id": "I-1", "mother_id": "I-2"},
+    {"id": "II-3", "sex": "male", "affected": {"甲病（类亨廷顿病）": "unaffected", "乙病（类白化病）": "unaffected"}},
+    {"id": "II-4", "sex": "female", "affected": {"甲病（类亨廷顿病）": "unaffected", "乙病（类白化病）": "unaffected"}},
+    {"id": "III-1", "sex": "male", "affected": {"甲病（类亨廷顿病）": "affected", "乙病（类白化病）": "unaffected"}, "father_id": "II-1", "mother_id": "II-4"},
+    {"id": "III-2", "sex": "female", "affected": {"甲病（类亨廷顿病）": "affected", "乙病（类白化病）": "unaffected"}, "father_id": "II-1", "mother_id": "II-4"},
+    {"id": "III-3", "sex": "female", "affected": {"甲病（类亨廷顿病）": "unaffected", "乙病（类白化病）": "affected"}, "is_proband": true, "father_id": "II-3", "mother_id": "II-2"},
+    {"id": "III-4", "sex": "male", "affected": {"甲病（类亨廷顿病）": "unaffected", "乙病（类白化病）": "unaffected"}, "father_id": "II-3", "mother_id": "II-2"}
+  ]
+}
